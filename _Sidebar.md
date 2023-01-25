@@ -7,7 +7,7 @@
 🐰 한승호
 </summary>
 <ul>
-<li><a href = "https://github.com/3-talking-potatoes/Coins-never-die/wiki/test111111"></li></li>
+<li><a href = "https://github.com/3-talking-potatoes/Coins-never-die/wiki/test111111">test111</a></li>
 </ul>
 </details>
 <details>
@@ -15,7 +15,7 @@
 🐳 이채은
 </summary>
 <ul>
-<li><a href = ""></li></li>
+<li><a href = ""></a></li>
 </ul>
 </details>
 <details>
@@ -23,7 +23,7 @@
 🐣 최유정
 </summary>
 <ul>
-<li><a href = ""></li></li>
+<li><a href = ""></a></li>
 </ul>
 </details>
 

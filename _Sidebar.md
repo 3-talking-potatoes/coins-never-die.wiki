@@ -7,7 +7,7 @@
 🐰 한승호
 </summary>
 <ul>
-<li><a href = "https://github.com/3-talking-potatoes/Coins-never-die/wiki/test111111">test111</a></li>
+<li><a href = ""></a></li>
 </ul>
 </details>
 <details>

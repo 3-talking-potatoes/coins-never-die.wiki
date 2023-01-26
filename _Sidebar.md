@@ -8,6 +8,7 @@
 </summary>
 <ul>
 <li><a href = "https://github.com/3-talking-potatoes/Coins-never-die/wiki/%F0%9F%A5%95-23.01.25-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%9D%BC%EC%B0%A8">🥕프로젝트 1일차</a></li>
+<li><a href = "https://github.com/3-talking-potatoes/Coins-never-die/wiki/%F0%9F%A5%95-23.01.26-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B82%EC%9D%BC%EC%B0%A8">🥕프로젝트 2일차</a></li>
 </ul>
 </details>
 <details>

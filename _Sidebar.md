@@ -3,7 +3,7 @@
 <h1>🎨회의록</h1>
 <details>
 <summary>
-날짜 Scrum
+회의록
 </summary>
 <ul>
 <li>

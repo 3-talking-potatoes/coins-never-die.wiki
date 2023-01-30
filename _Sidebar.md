@@ -7,7 +7,7 @@
 </summary>
 <ul>
 <li>
-<a href = "#">🌞 23.01.30</a>
+<a href = "#">🌞 23.01.30 Daily Scrum</a>
 </li>
 </ul>
 </details>

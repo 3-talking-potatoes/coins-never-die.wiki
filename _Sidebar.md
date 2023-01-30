@@ -3,7 +3,7 @@
 <h1>🎨회의록</h1>
 <details>
 <summary>
-회의록
+📑 Daily Scrum
 </summary>
 <ul>
 <li>

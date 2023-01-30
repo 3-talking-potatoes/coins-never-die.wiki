@@ -1,6 +1,16 @@
 <h1><a href = "https://github.com/3-talking-potatoes/Coins-never-die/wiki">HOME</a></h1>
 
 <h1>🎨회의록</h1>
+<details>
+<summary>
+날짜 Scrum
+</summary>
+<ul>
+<li>
+<a href = "#">🌞 23.01.30</a>
+</li>
+</ul>
+</details>
 <h1>📝회고</h1>
 <details>
 <summary>

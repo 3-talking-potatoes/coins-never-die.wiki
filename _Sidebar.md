@@ -11,6 +11,16 @@
 </li>
 </ul>
 </details>
+<details>
+<summary>
+💡Help
+</summary>
+<ul>
+<li>
+<a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%92%BB-%EA%B9%83%ED%97%99-%EB%AA%85%EB%A0%B9%EC%96%B4">💻 github 명령어</a>
+</li>
+</ul>
+</details>
 <h1>📝회고</h1>
 <details>
 <summary>

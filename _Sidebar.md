@@ -34,6 +34,7 @@
 <li><a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%A5%95-23.01.31-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-5%EC%9D%BC%EC%B0%A8">🥕프로젝트 5일차</a></li>
 <li><a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%A5%95-23.02.01-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-6%EC%9D%BC%EC%B0%A8">🥕프로젝트 6일차</a></li>
 <li><a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%A5%95-23.02.02-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-7%EC%9D%BC%EC%B0%A8">🥕프로젝트 7일차</a></li>
+<li><a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%A5%95-23.02.03-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-8%EC%9D%BC%EC%B0%A8">🥕프로젝트 8일차</a></li>
 </ul>
 </details>
 <details>

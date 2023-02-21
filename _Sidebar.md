@@ -8,6 +8,8 @@
 <ul>
 <li>
 <a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%8C%9E-23.01.30-Daily-Scrum">🌞 23.01.30 Daily Scrum</a>
+<a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%8C%9E-23.02.06-Daily-Scrum">🌞 23.02.06 Daily Scrum</a>
+<a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%8C%9E-23.02.13-Daily-Scrum">🌞 23.02.13 Daily Scrum</a>
 </li>
 </ul>
 </details>

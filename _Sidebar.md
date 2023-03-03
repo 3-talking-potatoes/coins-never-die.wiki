@@ -11,7 +11,11 @@
 <li><a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%8C%9E-23.02.10-Daily-Scrum">🌞 23.02.10 Daily Scrum</a></li>
 <li><a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%8C%9E-23.02.13-Daily-Scrum">🌞 23.02.13 Daily Scrum</a></li>
 <li><a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%8C%9E-23.02.15-Daily-Scrum">🌞 23.02.15 Daily Scrum</a></li>
-</li>
+<li><a href = "https://github.com/3-talking-potatoes/coins-never-die/wiki/%F0%9F%8C%9E-23.02.20-Daily-Scrum">🌞 23.02.20 Daily Scrum</a></li>
+
+
+
+
 </ul>
 </details>
 <details>
